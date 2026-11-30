@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #111827;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.placar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 800px;
+  background: linear-gradient(90deg, #004D98 0%, #A50044 50%, #ffffff 100%);
+  padding: 12px 24px;
+  border-radius: 10px 10px 0 0;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.time.barca {
+  color: #FFED02; /* Amarelo do uniforme do Barça */
+}
+
+.time.rival {
+  color: #111827;
+}
+
+.gols {
+  background-color: #111827;
+  color: #fff;
+  padding: 6px 18px;
+  border-radius: 8px;
+  font-size: 22px;
+}
+
+.instrucoes {
+  width: 800px;
+  background-color: #1f2937;
+  text-align: center;
+  padding: 8px;
+  font-size: 14px;
+  color: #d1d5db;
+}
+
+canvas {
+  background-color: #2e8b57; /* Verde gramado */
+  border: 4px solid #ffffff;
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+  display: block;
+}
+
+/* Estilo da janela de perguntas */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.escondido {
+  display: none;
+}
+
+.modal-conteudo {
+  background-color: #1f2937;
+  border: 3px solid #FFED02;
+  border-radius: 12px;
+  padding: 25px;
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+}
+
+.modal-conteudo h2 {
+  color: #FFED02;
+  margin-bottom: 12px;
+}
+
+.modal-conteudo p {
+  font-size: 16px;
+  margin-bottom: 18px;
+  line-height: 1.4;
+}
+
+.opcoes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn-opcao {
+  background-color: #004D98;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-opcao:hover {
+  background-color: #A50044;
+}
+
+.feedback {
+  margin-top: 12px;
+  font-weight: bold;
+  min-height: 20px;
+}

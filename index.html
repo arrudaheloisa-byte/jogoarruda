@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barça Digital - Educação Digital em Campo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="placar">
+    <div class="time barca">FC BARCELONA (Yamal)</div>
+    <div class="gols" id="placar-gols">0 x 0</div>
+    <div class="time rival">REAL MADRID</div>
+  </div>
+
+  <div class="instrucoes">
+    Use as <strong>SETAS</strong> para conduzir a bola • Aperte <strong>ESPAÇO</strong> na área para chutar!
+  </div>
+
+  <!-- Onde o jogo é desenhado -->
+  <canvas id="campo" width="800" height="450"></canvas>
+
+  <!-- Caixinha de Pergunta de Educação Digital (começa escondida) -->
+  <div id="modal-pergunta" class="modal escondido">
+    <div class="modal-conteudo">
+      <h2>⚠️ Desafio Digital!</h2>
+      <p id="texto-pergunta">Pergunta aqui...</p>
+      <div id="opcoes-resposta" class="opcoes"></div>
+      <p id="feedback" class="feedback"></p>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
